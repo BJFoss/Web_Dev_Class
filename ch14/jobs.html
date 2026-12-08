@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,71 +6,90 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="javajam.css">
 
-    
     <title>JavaJam Coffee Bar Jobs</title>
+
+    <script src="javajam.js" defer></script>
 </head>
+
 <body>
-    <div id ="wrapper">
-          <header>
-   <a href="index.html"><h1>JavaJam Coffee Bar</h1></a>
-    </header>
-      <nav>
-        <ul>
-           
-        <li><b><a href="index.html">Home</a></b></li>
-        <li><b><a href="menu.html">Menu</a></b></li>
-        <li><b><a href="music.html">Music</a></b></li>
-        <li><b><a href="jobs.html">Jobs</a></b></li>
-        </ul>
-    </nav>
-    
-    <main>
-       <div id="herojobs"></div>
-       <h2>Jobs at JavaJam</h2>
-       <p>Want to work at JavaJam? Fill out the form below to start your
-         application. All information is required.</p>
-         <form method="post" action="https://webdevbasics.net/scripts/javajam8.php">
-            <label for="myFName">First Name</label>
-            <input type="text" name="myFName" id="myFName" required>
-            <label for="myLName">Last Name</label>
-            <input type="text" name="myLName" id="myLName" required>
+    <div id="wrapper">
 
-            <label for="myPhone">Phone Number</label>
-            <input type="tel" name="myPhone" id="myPhone" required>
+        <header>
+            <a href="index.html">
+                <h1>JavaJam Coffee Bar</h1>
+            </a>
+        </header>
 
-            <label for="myAddress">Street Address</label>
-            <input type="text" name="myAddress" id="myAddress" required>
+        <nav>
+            <ul>
+                <li><b><a href="index.html">Home</a></b></li>
+                <li><b><a href="menu.html">Menu</a></b></li>
+                <li><b><a href="music.html">Music</a></b></li>
+                <li><b><a href="jobs.html">Jobs</a></b></li>
+            </ul>
+        </nav>
 
-             <label for="myCity">City</label>
-            <input type="text" name="myCity" id="myCity" required>
+        <main>
+            <div id="herojobs"></div>
 
-             <label for="myState">State</label>
-            <input type="text" name="myState" id="myState" required>
+            <h2>Jobs at JavaJam</h2>
 
-            <label for="myZip">Zipcode</label>
-            <input type="text" name="myZip" id="myZip" minlength="5" maxlength="9" required>
+            <p>
+                Want to work at JavaJam? Fill out the form below to start your
+                application. All information is required.
+            </p>
 
-            <label for="myEmail">E-mail:</label>
-            <input type="email" name="myEmail" id="myEmail" required>
+            <form method="post"
+                  action="https://webdevbasics.net/scripts/javajam8.php"
+                  onsubmit="return validateForm();">
 
-            <label for="myStart">Start Date:</label>
-            <input type="date" name="myStart" id="myStart" required>
+                <label for="myFName">First Name</label>
+                <input type="text" name="myFName" id="myFName" required>
 
-            <label for="myExperience">Experience:</label>
-            <textarea name="myExperience" id="myExperience" rows="2" cols="20" required></textarea>
+                <label for="myLName">Last Name</label>
+                <input type="text" name="myLName" id="myLName" required>
 
-            <input type="submit" id="mySubmit" value="Apply Now">
-            
+                <label for="myPhone">Phone Number</label>
+                <input type="tel" name="myPhone" id="myPhone"
+                       placeholder="000-000-0000" required>
 
+                <label for="myAddress">Street Address</label>
+                <input type="text" name="myAddress" id="myAddress" required>
 
-         </form>
-    </main>
-    <footer>
-    
-            <small><i>Copyright &copy; 2020 JavaJam Coffee Bar<br>
-                <a href="mailto:bfoss1@ivytech.edu">Brendan Foss</a>
-            </i></small>
+                <label for="myCity">City</label>
+                <input type="text" name="myCity" id="myCity" required>
+
+                <label for="myState">State</label>
+                <input type="text" name="myState" id="myState" required>
+
+                <label for="myZip">Zipcode</label>
+                <input type="text" name="myZip" id="myZip"
+                       minlength="5" maxlength="9" required>
+
+                <label for="myEmail">E-mail:</label>
+                <input type="email" name="myEmail" id="myEmail" required>
+
+                <label for="myStart">Start Date:</label>
+                <input type="date" name="myStart" id="myStart" required>
+
+                <label for="myExperience">Experience:</label>
+                <textarea name="myExperience" id="myExperience"
+                          rows="2" cols="20" required></textarea>
+
+                <input type="submit" id="mySubmit" value="Apply Now">
+
+            </form>
+        </main>
+
+        <footer>
+            <small>
+                <i>
+                    Copyright &copy; 2020 JavaJam Coffee Bar<br>
+                    <a href="mailto:bfoss1@ivytech.edu">Brendan Foss</a>
+                </i>
+            </small>
         </footer>
+
     </div>
 </body>
 </html>
