@@ -78,7 +78,8 @@ html, body {
 }
 
 main {
-    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 body {
@@ -92,16 +93,19 @@ main {
     justify-content: center;
     align-items: center;
 
-    background-color: rgba(82, 109, 130, 0.80);
-    border: 1px solid rgba(255, 255, 255, 0.4);
-    border-radius: 15px;
-    margin: 30px;
-    padding: 25px;
+   
 }
 main h2{
-    color:aliceblue;
+    color: aliceblue;
     text-align: center;
     text-shadow: 1px 1px 2px #000000;
+    background-color: slategray;
+    opacity: .8;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 10px 20px;
 }
 
 footer { color: #333333;
@@ -115,3 +119,249 @@ footer { color: #333333;
         border-top: 2px solid #168AAD;
 
     }
+   
+    .paragraph{
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        color: aliceblue;
+        margin: 0 auto;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .heading{
+        padding: 50px;
+    }
+
+    /*Section CSS*/
+    .TextSection{
+        margin: 0 auto;
+        width: 75%;
+        background-color: rgba(82, 109, 130, 0.80);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        padding: 20px;  
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+    
+    .ImageSection{
+        margin: 0 auto;
+        width: 75%;
+        display: flex;
+        justify-content: center;
+        background-color: rgba(208, 208, 208, .6);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        
+        margin-bottom: 0;
+        padding-bottom: 0;
+        padding: 20px;
+    }
+
+
+
+    /*Here i'm just going to put all my pictures to use*/
+    #AbyssBg{
+        height: 300px;
+        background-image: url("AbyssBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+    #AbyssFish1{
+        height: 300px;
+        background-image: url("AbyssFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+    #AbyssFish2{
+        height: 300px;
+        background-image: url("AbyssFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+#BathBG{
+    height: 300px;
+        background-image: url("BathBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#Bio{
+    height: 300px;
+        background-image: url("Bio.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#BLFish1{
+    height: 300px;
+        background-image: url("BLFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#BLFish2{
+    height: 300px;
+        background-image: url("BLFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#EpipBG{
+    height: 300px;
+        background-image: url("EpipBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#EpipFish1{
+    height: 300px;
+        background-image: url("EpipFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#EpipFish2{
+    height: 300px;
+        background-image: url("EpipFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#HadalFish1{
+    height: 300px;
+        background-image: url("HadalFish.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#HadalFish2{
+    height: 300px;
+        background-image: url("HadalFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#MesoBG{
+    height: 300px;
+        background-image: url("MesoBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#MesoFish1{
+        height: 300px;
+        background-image: url("MesoFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#MesoFish2{
+    height: 300px;
+        background-image: url("MesoFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanFact1{
+        float: left;
+        height: 225px;
+        width: 225px;
+        background-image: url("oceanFact1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        margin: 0 15px 15px 0;
+}
+
+#OceanFact2{
+    height: 300px;
+        background-image: url("oceanFact2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanFact3{
+    height: 300px;
+        background-image: url("oceanFact3.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanFact4{
+    height: 300px;
+        background-image: url("oceanfact4.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution1{
+        height: 300px;
+        background-image: url("OceanPollution1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution2{
+        height: 300px;
+        width: 300px;
+        background-image: url("OceanPollution2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution3{
+        height: 300px;
+        background-image: url("OceanPollution3.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution4{
+        height: 300px;
+        background-image: url("oceanpollution4.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanZonesWildlife{
+        height: 500px;
+        width: 800px;
+        background-image: url("OceanZonesWildlife.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#Turtle{
+        height: 300px;
+        background-image: url("Turtle.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+    /*End of pictures*/
