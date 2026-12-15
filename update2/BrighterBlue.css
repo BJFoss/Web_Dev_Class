@@ -1,20 +1,4 @@
-body::before {
-    content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
 
-    background-image: 
-        linear-gradient(rgba(128, 128, 128, 0.3), rgba(128, 128, 128, 0.4)),
-        url("Ocean.jpg");
-
-    background-size: cover;
-    background-position: center;
-    filter: blur(2px);
-    z-index: -1;
-}
 header{
     background-color: rgb(18, 59, 80, .97);
     padding: .7em;
@@ -77,10 +61,6 @@ html, body {
     flex-direction: column;
 }
 
-main {
-    display: flex;
-    flex-direction: column;
-}
 
 body {
     position: relative;
@@ -90,12 +70,14 @@ body {
 main {
     flex: 1;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
-
-   
+    flex-direction: column;
+    padding-top: 40px;
 }
-main h2{
+
+
+/*main h2{
     color: aliceblue;
     text-align: center;
     text-shadow: 1px 1px 2px #000000;
@@ -106,6 +88,25 @@ main h2{
     width: fit-content;
     margin: 0 auto;
     padding: 10px 20px;
+}*/
+
+main h2 {
+    color: white;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 2em;
+    font-weight: bold;
+
+    background-color: rgba(173, 216, 230, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+
+    padding: 10px 20px;
+    width: 75%;
+    margin: 10px auto;
+
+    text-shadow: 2px 2px 4px #000000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 
 footer { color: #333333;
@@ -135,11 +136,10 @@ footer { color: #333333;
 
     /*Section CSS*/
     .TextSection{
-        margin: 0 auto;
         width: 75%;
-        
+    margin: 0 auto;
         background-color: rgb(18, 59, 80, .97);
-        
+        text-shadow: 1px 1px 2px #000000;
         margin-bottom: 0;
         padding-bottom: 0;
     }
@@ -150,31 +150,49 @@ footer { color: #333333;
         display: flex;
         justify-content: center;
         background-color: rgba(208, 208, 208, .6);
-        
+        align-items: center;
         
         margin-bottom: 0;
         padding-bottom: 0;
         
     }
 
+    .ImageSection p{
+        width: 35%;
+        padding: 10px;
+        text-align: center;
+        font-family: Century Gothic, sans-serif;
+        color: aliceblue;
+        margin: 0 auto;
+        text-align: center;
+        text-shadow: 1px 1px 2px #000000;
+    }
+
     .infoDivider{
         margin: 0 auto;
         width: 75%;
         min-height: 125px;
+        background-color: #168AAD;
+       
     }
 
     .infoDivider ul{
     display: flex;
-    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    gap: 0px;
     width: 100%;
     height: 100%;
     padding: 0;
     margin: 0;
     list-style-type: none;
 }
+
+
     .infoDivider li {
     
     flex: 1;
+    
     display: flex;
     justify-content: center;
     flex-direction: column;
@@ -182,7 +200,7 @@ footer { color: #333333;
     text-align: center;
     background-color: #168AAD;
     color: aliceblue;
-    padding-top: 10px;
+    padding-top: 0;
     
     
 }
@@ -192,13 +210,89 @@ footer { color: #333333;
     font-weight: 900;
     margin-bottom: 5px;
     font-family: Century Gothic, sans-serif;
+    text-shadow: 1px 1px 2px #000000;
 }
 
 .infoDivider li p{
     font-weight: 100;
     margin-top: 0;
     font-style: italic;
+    text-shadow: 1px 1px 2px #000000;
+    margin-right: 5px;
+    margin-left: 5px;
 }
+
+
+.PollutionTable {
+    width: 75%;
+    margin: 0 auto;
+    background-color: rgba(35, 55, 70, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    overflow-x: auto;
+}
+
+.PollutionTable h2 {
+    color: aliceblue;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 1px 2px 3px black;
+}
+
+.PollutionTable table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.PollutionTable th,
+.PollutionTable td {
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.PollutionTable thead th {
+    background-color: rgba(30, 85, 110, 0.95);
+    color: white;
+    font-size: 1.05em;
+}
+
+.PollutionTable tbody tr:nth-child(odd) {
+    background-color: rgba(35, 65, 85, 0.95);
+    color: white;
+}
+
+.PollutionTable tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #263B4A;
+}
+
+.PollutionTable tbody th {
+    font-weight: bold;
+}
+
+.PollutionTable tbody tr:hover {
+    background-color: #64C7D8;
+    color: #172C3A;
+}
+
+@media (max-width: 700px) {
+    .PollutionTable {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .PollutionTable th,
+    .PollutionTable td {
+        padding: 10px;
+        font-size: 0.9em;
+    }
+
+    .PollutionTable table {
+        min-width: 600px;
+    }
+}
+
 
     /*Here i'm just going to put all my pictures to use*/
     #AbyssBg{
@@ -258,7 +352,9 @@ footer { color: #333333;
 }
 
 #EpipBG{
-    height: 300px;
+    height: 250px;
+    width: 400px;
+    float: left;
         background-image: url("EpipBG.jpg");
         background-size: cover;
         background-repeat: no-repeat;
@@ -267,6 +363,7 @@ footer { color: #333333;
 
 #EpipFish1{
     height: 300px;
+    width: 100%;
         background-image: url("EpipFish1.jpg");
         background-size: cover;
         background-repeat: no-repeat;
@@ -275,6 +372,7 @@ footer { color: #333333;
 
 #EpipFish2{
     height: 300px;
+    width: 100%;
         background-image: url("EpipFish2.jpg");
         background-size: cover;
         background-repeat: no-repeat;
@@ -314,11 +412,14 @@ footer { color: #333333;
 }
 
 #MesoFish2{
-    height: 300px;
+    height: 250px;
+    width: 400px;
+    float: left;
         background-image: url("MesoFish2.jpg");
         background-size: cover;
         background-repeat: no-repeat;
         background-size: 100% 100%;
+        margin-top: 10px;
 }
 
 #OceanFact1{
@@ -345,6 +446,7 @@ footer { color: #333333;
 
 #OceanFact3{
     height: 300px;
+    width: 100%;
         background-image: url("oceanFact3.jpg");
         background-size: cover;
         background-repeat: no-repeat;
@@ -408,5 +510,8 @@ footer { color: #333333;
         background-size: cover;
         background-repeat: no-repeat;
         background-size: 100% 100%;
+        float: right;
+        width: 300px;
+        margin-left: 40px;
 }
     /*End of pictures*/
