@@ -1,0 +1,769 @@
+
+header{
+    background-color: rgb(18, 59, 80, .97);
+    padding: .7em;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+header, h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    font-weight: 300;
+}
+
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+nav li {
+    display: inline;
+    border-right: 1px solid white;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+nav li:last-child {
+    border-right: none;
+}
+
+nav a:link,
+nav a:visited {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #64C7D8;
+}
+
+nav a:active {
+    color: white;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 40px;
+}
+
+
+/*main h2{
+    color: aliceblue;
+    text-align: center;
+    text-shadow: 1px 1px 2px #000000;
+    background-color: slategray;
+    opacity: .8;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 10px 20px;
+}*/
+
+main h2 {
+    color: white;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 2em;
+    font-weight: bold;
+
+    background-color: rgba(173, 216, 230, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+
+    padding: 10px 20px;
+    width: 75%;
+    margin: 10px auto;
+
+    text-shadow: 2px 2px 4px #000000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+footer { color: #333333;
+        font-size: .75em;
+        font-style: italic; 
+        background-color: rgba(51, 111, 122);
+        border-radius: 10px;
+        text-align: center;
+        font-style: italic;
+        padding: 1em;
+        border-top: 2px solid #168AAD;
+
+    }
+   
+    .paragraph{
+        text-align: center;
+        font-family: Century Gothic, sans-serif;
+        color: aliceblue;
+        margin: 0 auto;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .heading{
+        padding: 50px;
+    }
+
+
+    /*Section CSS*/
+    .TextSection{
+        width: 75%;
+    margin: 0 auto;
+        background-color: rgb(18, 59, 80);
+        text-shadow: 1px 1px 2px #000000;
+        margin-bottom: 0;
+        padding-bottom: 0;
+        
+        
+    }
+    
+    .ImageSection{
+        margin: 0 auto;
+        width: 75%;
+        display: flex;
+        justify-content: center;
+        background-color: rgba(39, 98, 89);
+        align-items: center;
+        margin-bottom: 0;
+        padding-bottom: 0;
+        
+    }
+
+    .ImageSection p{
+        width: 35%;
+        padding: 10px;
+        text-align: center;
+        font-family: Century Gothic, sans-serif;
+        color: aliceblue;
+        margin: 0 auto;
+        text-align: center;
+        text-shadow: 1px 1px 2px #000000;
+    }
+
+    .infoDivider{
+        margin: 0 auto;
+        width: 75%;
+        min-height: 125px;
+        background-color: #012f3d;
+      
+    }
+
+    .infoDivider ul{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    gap: 0px;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    
+    margin: 0;
+    list-style-type: none;
+}
+
+
+    .infoDivider li {
+    
+    flex: 1;
+    
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: aliceblue;
+    padding-top: 10px;
+    
+    
+}
+
+.infoDivider li h3{
+    font-size: 1.5em;
+    font-weight: 900;
+    margin-bottom: 5px;
+    font-family: Century Gothic, sans-serif;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+.infoDivider li p{
+    font-weight: 100;
+    margin-top: 0;
+    font-style: italic;
+    text-shadow: 1px 1px 2px #000000;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+
+.PollutionTable {
+    width: 75%;
+    margin: 0 auto;
+    background-color: rgba(35, 55, 70);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    overflow-x: auto;
+}
+
+.PollutionTable h2 {
+    color: aliceblue;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 1px 2px 3px black;
+}
+
+.PollutionTable table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.PollutionTable th,
+.PollutionTable td {
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.PollutionTable thead th {
+    background-color: rgba(30, 85, 110, 0.95);
+    color: white;
+    font-size: 1.05em;
+}
+
+.PollutionTable tbody tr:nth-child(odd) {
+    background-color: rgba(35, 65, 85, 0.95);
+    color: white;
+}
+
+.PollutionTable tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #263B4A;
+}
+
+.PollutionTable tbody th {
+    font-weight: bold;
+}
+
+.PollutionTable tbody tr:hover {
+    background-color: #64C7D8;
+    color: #172C3A;
+}
+
+@media (max-width: 700px) {
+    .PollutionTable {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .PollutionTable th,
+    .PollutionTable td {
+        padding: 10px;
+        font-size: 0.9em;
+    }
+
+    .PollutionTable table {
+        min-width: 600px;
+    }
+}
+
+.BannerSection{
+    width: 75%;
+    margin: 0 auto;
+    height: 600px;
+    text-shadow: 1px 1px 2px #000000;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    background-color: darkslategrey;
+   
+}
+
+.BannerSection h3{
+    color:azure;
+    margin-bottom: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.5em;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+.BannerSection h4{
+    margin-top: 0;
+    color: #64C7D8;
+    text-decoration: underline;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.5em;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+.BannerButton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: #64C7D8;
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.BannerButton:hover {
+    background-color: #FFFFFF;
+    color: #102A43;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+#BannerText {
+    text-align: left;
+    transform: translate(30px, 0);
+    width: 100%;
+}
+
+section{
+    box-shadow: -5px 0px 10px rgba(0, 0, 0, .3),
+                 5px 0px 10px rgba(0, 0, 0, .3);
+}
+
+#ActivistList{
+    display: flex;
+    flex-direction: column;
+}
+#ActivistList a {
+    display: block;
+    width: 250px;
+    height: 150px;
+    margin-bottom: 50px;
+    margin-right: 25px;
+}
+
+#ActivistList li{
+    display: flex;
+    align-items: center;
+    font-family: Century Gothic, sans-serif;
+    color: aliceblue;
+    background-color: rgba(173, 216, 230, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+
+    margin-bottom: 50px;
+    margin-right: 10px;
+    overflow: hidden;
+    padding: 10px;
+}
+#ActivistList h4{
+    width: 400px;
+    font-weight: bolder;
+
+}
+
+
+.NewsletterSection {
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(15, 45, 65, 0.90);
+    border: 2px solid rgba(173, 216, 230, 0.6);
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.NewsletterSection h2 {
+    color: #A8E6F0;
+    margin-bottom: 15px;
+}
+
+.NewsletterSection p {
+    line-height: 1.6;
+}
+
+.NewsletterSection form {
+    width: 80%;
+    margin: 25px auto 0;
+    text-align: left;
+}
+
+.NewsletterInput {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.NewsletterInput label {
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.NewsletterInput input {
+    padding: 12px;
+    border: 1px solid #8BCAD8;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+.NewsletterInput input:focus {
+    outline: 2px solid #64C7D8;
+}
+
+.NewsletterCheckbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.NewsletterCheckbox input {
+    width: 17px;
+    height: 17px;
+    accent-color: #64C7D8;
+}
+
+.NewsletterSection button {
+    padding: 12px 25px;
+    margin: 5px;
+    background: #64C7D8;
+    color: #102D3D;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.NewsletterSection button:hover {
+    background: #A8E6F0;
+    transform: translateY(-2px);
+}
+
+.NewsletterSection .ResetButton {
+    background: #D5E5EA;
+}
+
+#NewsletterMessage {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+    .NewsletterSection {
+        width: 85%;
+        padding: 20px;
+    }
+
+    .NewsletterSection form {
+        width: 100%;
+    }
+}
+
+
+    /*Here i'm just going to put all my pictures to use*/
+    #AbyssBg{
+        height: 300px;
+        background-image: url("AbyssBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+    #AbyssFish1{
+        height: 300px;
+        background-image: url("AbyssFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+    #AbyssFish2{
+        height: 300px;
+        background-image: url("AbyssFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+#BathBG{
+    height: 300px;
+        background-image: url("BathBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#Bio{
+    height: 300px;
+        background-image: url("Bio.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#BLFish1{
+    height: 300px;
+        background-image: url("BLFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#BLFish2{
+    height: 300px;
+        background-image: url("BLFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#EpipBG{
+    height: 250px;
+    width: 400px;
+    float: left;
+        background-image: url("EpipBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#EpipFish1{
+    height: 300px;
+    width: 100%;
+        background-image: url("EpipFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#EpipFish2{
+    height: 300px;
+    width: 100%;
+        background-image: url("EpipFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#HadalFish1{
+    height: 300px;
+        background-image: url("HadalFish.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#HadalFish2{
+    height: 300px;
+        background-image: url("HadalFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#MesoBG{
+    height: 300px;
+        background-image: url("MesoBG.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#MesoFish1{
+        height: 300px;
+        background-image: url("MesoFish1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#MesoFish2{
+    height: 250px;
+    width: 400px;
+    float: left;
+        background-image: url("MesoFish2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        margin-top: 10px;
+}
+
+#OceanFact1{
+        float: left;
+        height: 225px;
+        width: 225px;
+        background-image: url("oceanFact1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        margin: 0 15px 15px 0;
+}
+
+#OceanFact2{
+    height: 300px;
+    float: right;
+    width: 300px;
+        background-image: url("oceanFact2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        margin-left: 40px;
+}
+
+#OceanFact3{
+    height: 300px;
+    width: 100%;
+        background-image: url("oceanFact3.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanFact4{
+    height: 300px;
+        background-image: url("oceanfact4.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution1{
+        height: 300px;
+        background-image: url("OceanPollution1.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution2{
+        height: 300px;
+        width: 300px;
+        background-image: url("OceanPollution2.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution3{
+        height: 300px;
+        background-image: url("OceanPollution3.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanPollution4{
+        height: 300px;
+        background-image: url("oceanpollution4.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+}
+
+#OceanZonesWildlife{
+        height: 400px;
+        width: 500px;
+        background-image: url("OceanZonesWildlife.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        float: right;
+}
+
+#Turtle{
+        height: 300px;
+        background-image: url("Turtle.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        float: right;
+        width: 300px;
+        margin-left: 40px;
+}
+
+#Jellyfish{
+    height: 100%;
+        background-image: url("Jellyfish.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        float: right;
+        width: 100%;
+        margin-left: 40px;
+        margin-right: 0;
+}
+#OceanPNG{
+    height: 75px;
+        background-image: url("OceanLogo.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        width: 75px;
+       justify-self: center;
+}
+#OceanConlogo{
+    height: 150px;
+        background-image: url("OceanConLogo.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        width: 250px;
+        border-radius: 12px;
+      
+}
+#OceanCleanuplogo{
+    height: 150px;
+        background-image: url("OceancleanupLogo.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        width: 250px;
+        border-radius: 12px;
+       
+}
+#Surfrider{
+    height: 150px;
+        background-image: url("SurfriderLogo.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        width: 250px;
+        border-radius: 12px;
+      
+}
+    /*End of pictures*/
